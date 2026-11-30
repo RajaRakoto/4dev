@@ -37,5 +37,13 @@
 		"ref": "",
 		"description": "Prettier is a code formatter that supports various programming languages and can be integrated with many code editors.",
 		"note": 5
+	},
+	{
+		"name": "bestjson",
+		"keywords": ["formatter", "validator", "json", "diff"],
+		"url": "https://bestjson.com/",
+		"ref": "",
+		"description": "Free browser-based formatting, syntax validation and structural comparison of JSON with local input processing and no account requirement.",
+		"note": 0
 	}
 ]
